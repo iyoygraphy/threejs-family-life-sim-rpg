@@ -1,0 +1,137 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="2200" height="1640" viewBox="0 0 2200 1640">
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#536370" stroke-width="1.5"/></marker>
+  <pattern id="tiles" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#c3d6dc" stroke-width="1"/></pattern>
+  <style>
+    .title{font:700 38px Arial,sans-serif;fill:#30414b;letter-spacing:1px}
+    .sub{font:20px Arial,sans-serif;fill:#657681}
+    .paneltitle{font:700 25px Arial,sans-serif;fill:#30414b}
+    .label{font:700 15px Arial,sans-serif;fill:#344653;text-anchor:middle}
+    .small{font:14px Arial,sans-serif;fill:#536370}
+    .note{font:16px Arial,sans-serif;fill:#536370}
+    .dim{font:700 17px Arial,sans-serif;fill:#536370}
+    .wall{fill:#43535d}
+    .door{stroke:#9b7047;stroke-width:3;fill:none}
+  </style>
+</defs>
+<rect width="2200" height="1640" fill="#f4f0e8"/>
+<text x="64" y="76" class="title">RUMAH AIZAH  |  LEMBAR MODEL LINGKUNGAN</text>
+<text x="66" y="112" class="sub">Rumah satu lantai • dimensi luar 6,00 × 10,00 m • 2 kamar tidur, kamar mandi, dapur, ruang tamu</text>
+<line x1="64" y1="145" x2="2136" y2="145" stroke="#d3d9d7" stroke-width="2"/>
+<rect x="48" y="180" width="1080" height="1380" rx="24" fill="#fffdf9" stroke="#d8d4ca" stroke-width="2"/>
+<image href="Rumah_Aizah_6x10_Model_Sheet.png" x="65" y="195" width="1045" height="1350" preserveAspectRatio="xMidYMid meet"/>
+<rect x="1160" y="180" width="992" height="1380" rx="24" fill="#fffdf9" stroke="#d8d4ca" stroke-width="2"/>
+<text x="1200" y="232" class="paneltitle">DENAH TERUKUR</text>
+<text x="1200" y="262" class="small">Belakang di atas • pintu utama di sisi depan</text>
+<text x="1200" y="292" class="small">Skema 1:10 pada halaman ini (1 m = 70 px)</text>
+
+<!-- dimension arrows -->
+<line x1="1450" y1="332" x2="1870" y2="332" stroke="#536370" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="1660" y="322" class="dim" text-anchor="middle">6,00 m</text>
+<line x1="1414" y1="355" x2="1414" y2="1055" stroke="#536370" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="1392" y="705" class="dim" text-anchor="middle" transform="rotate(-90 1392 705)">10,00 m</text>
+
+<!-- footprint / floors -->
+<rect x="1450" y="355" width="420" height="700" class="wall"/>
+<rect x="1460.5" y="365.5" width="399" height="679" fill="#efe1cc"/>
+<!-- room floors -->
+<rect x="1460.5" y="365.5" width="157.5" height="280" fill="#f4e7d6"/>
+<rect x="1702" y="365.5" width="157.5" height="280" fill="#f4e7d6"/>
+<rect x="1618" y="365.5" width="73.5" height="448.5" fill="#e7d1ad"/>
+<rect x="1460.5" y="656" width="157.5" height="168" fill="#e2ecd9"/>
+<rect x="1702" y="656" width="157.5" height="168" fill="#dcecf0"/>
+<rect x="1702" y="656" width="157.5" height="168" fill="url(#tiles)" opacity="0.75"/>
+<rect x="1460.5" y="834.5" width="399" height="210" fill="#f6ead8"/>
+
+<!-- interior walls, with clear door gaps -->
+<rect x="1618" y="365.5" width="10.5" height="109.5" class="wall"/>
+<rect x="1618" y="530" width="10.5" height="116" class="wall"/>
+<rect x="1691.5" y="365.5" width="10.5" height="109.5" class="wall"/>
+<rect x="1691.5" y="530" width="10.5" height="116" class="wall"/>
+<rect x="1618" y="656" width="10.5" height="44" class="wall"/>
+<rect x="1618" y="755" width="10.5" height="69" class="wall"/>
+<rect x="1691.5" y="656" width="10.5" height="44" class="wall"/>
+<rect x="1691.5" y="755" width="10.5" height="69" class="wall"/>
+<!-- transverse walls, leave central passage open -->
+<rect x="1460.5" y="645.5" width="168" height="10.5" class="wall"/>
+<rect x="1691.5" y="645.5" width="168" height="10.5" class="wall"/>
+<rect x="1460.5" y="824" width="168" height="10.5" class="wall"/>
+<rect x="1691.5" y="824" width="168" height="10.5" class="wall"/>
+
+<!-- door leaves and swing arcs -->
+<path d="M1628.5 475 A55 55 0 0 0 1573.5 530 M1628.5 475 L1573.5 475" class="door"/>
+<path d="M1691.5 475 A55 55 0 0 1 1746.5 530 M1691.5 475 L1746.5 475" class="door"/>
+<path d="M1628.5 700 A55 55 0 0 0 1573.5 755 M1628.5 700 L1573.5 700" class="door"/>
+<path d="M1691.5 700 A55 55 0 0 1 1746.5 755 M1691.5 700 L1746.5 700" class="door"/>
+<!-- front entry gap and open door -->
+<rect x="1618" y="1044.5" width="73.5" height="10.5" fill="#f4f0e8"/>
+<path d="M1618 1044.5 A73.5 73.5 0 0 1 1691.5 971 M1618 1044.5 L1618 971" class="door"/>
+
+<!-- windows -->
+<rect x="1495" y="355" width="54" height="10.5" fill="#83b9c1" stroke="#43535d" stroke-width="2"/>
+<rect x="1771" y="355" width="54" height="10.5" fill="#83b9c1" stroke="#43535d" stroke-width="2"/>
+<rect x="1495" y="1044.5" width="58" height="10.5" fill="#83b9c1" stroke="#43535d" stroke-width="2"/>
+<rect x="1767" y="1044.5" width="58" height="10.5" fill="#83b9c1" stroke="#43535d" stroke-width="2"/>
+
+<!-- bedroom labels and simple furniture -->
+<text x="1539" y="393" class="label">KAMAR TIDUR 1</text>
+<text x="1539" y="415" class="small" text-anchor="middle">2,25 × 4,00 m</text>
+<rect x="1482" y="442" width="98" height="145" rx="8" fill="#bd8b68"/>
+<rect x="1488" y="449" width="86" height="132" rx="7" fill="#e6b9ae"/>
+<rect x="1495" y="455" width="34" height="25" rx="6" fill="#fff7eb"/>
+<rect x="1580" y="455" width="28" height="72" rx="3" fill="#9d7657"/>
+<circle cx="1601" cy="490" r="2" fill="#f7e1a4"/>
+<text x="1781" y="393" class="label">KAMAR TIDUR 2</text>
+<text x="1781" y="415" class="small" text-anchor="middle">2,25 × 4,00 m</text>
+<rect x="1732" y="442" width="98" height="145" rx="8" fill="#bd8b68"/>
+<rect x="1738" y="449" width="86" height="132" rx="7" fill="#b7c9de"/>
+<rect x="1745" y="455" width="34" height="25" rx="6" fill="#fff7eb"/>
+<rect x="1830" y="455" width="25" height="72" rx="3" fill="#9d7657"/>
+<circle cx="1848" cy="490" r="2" fill="#f7e1a4"/>
+<text x="1654.5" y="605" class="small" text-anchor="middle" transform="rotate(-90 1654.5 605)">KORIDOR 0,90 m</text>
+
+<!-- kitchen -->
+<text x="1539" y="684" class="label">DAPUR</text>
+<text x="1539" y="704" class="small" text-anchor="middle">2,25 × 2,40 m</text>
+<rect x="1470" y="747" width="132" height="51" rx="5" fill="#98a88d" stroke="#65745e" stroke-width="2"/>
+<line x1="1470" y1="770" x2="1602" y2="770" stroke="#65745e" stroke-width="2"/>
+<rect x="1478" y="753" width="40" height="16" rx="4" fill="#c7dfe0" stroke="#718c8f" stroke-width="2"/>
+<circle cx="1560" cy="758" r="7" fill="#35434a"/><circle cx="1580" cy="758" r="7" fill="#35434a"/>
+<circle cx="1560" cy="758" r="3" fill="#c7d1d5"/><circle cx="1580" cy="758" r="3" fill="#c7d1d5"/>
+
+<!-- bathroom -->
+<text x="1781" y="684" class="label">KAMAR MANDI</text>
+<text x="1781" y="704" class="small" text-anchor="middle">2,25 × 2,40 m</text>
+<rect x="1714" y="731" width="50" height="58" rx="5" fill="#c7e0e5" stroke="#7f9da5" stroke-width="2"/>
+<circle cx="1739" cy="745" r="5" fill="#7f9da5"/>
+<rect x="1780" y="735" width="31" height="28" rx="7" fill="#fffdf9" stroke="#8ba2a6" stroke-width="2"/>
+<rect x="1787" y="758" width="18" height="24" rx="8" fill="#fffdf9" stroke="#8ba2a6" stroke-width="2"/>
+<rect x="1820" y="747" width="28" height="20" rx="5" fill="#fffdf9" stroke="#8ba2a6" stroke-width="2"/>
+<rect x="1825" y="764" width="18" height="12" rx="5" fill="#fffdf9" stroke="#8ba2a6" stroke-width="2"/>
+
+<!-- living room -->
+<text x="1660" y="866" class="label">RUANG TAMU</text>
+<text x="1660" y="888" class="small" text-anchor="middle">5,70 × 3,00 m</text>
+<rect x="1480" y="923" width="142" height="67" rx="16" fill="#d8b7a0" stroke="#a88771" stroke-width="2"/>
+<rect x="1488" y="930" width="126" height="28" rx="10" fill="#ead2bc"/>
+<rect x="1488" y="962" width="58" height="22" rx="8" fill="#dcae9e"/>
+<rect x="1552" y="962" width="62" height="22" rx="8" fill="#dcae9e"/>
+<ellipse cx="1664" cy="963" rx="48" ry="25" fill="#bb8b60" stroke="#936b49" stroke-width="2"/>
+<rect x="1778" y="913" width="52" height="90" rx="4" fill="#9a7558"/>
+<rect x="1786" y="923" width="36" height="38" rx="3" fill="#36444c"/>
+
+<!-- scale and room schedule -->
+<line x1="1200" y1="1100" x2="2110" y2="1100" stroke="#d3d9d7" stroke-width="2"/>
+<text x="1200" y="1140" class="paneltitle">PROGRAM RUANG</text>
+<text x="1200" y="1180" class="note">2 × kamar tidur</text>
+<text x="1200" y="1212" class="note">1 × kamar mandi</text>
+<text x="1200" y="1244" class="note">1 × dapur</text>
+<text x="1200" y="1276" class="note">1 × ruang tamu</text>
+<text x="1660" y="1140" class="paneltitle">CATATAN MODEL 3D</text>
+<text x="1660" y="1180" class="note">Dimensi luar termasuk dinding: 6,00 × 10,00 m (60 m²).</text>
+<text x="1660" y="1212" class="note">Ukuran ruang bersih perkiraan; dinding luar dan partisi 0,15 m.</text>
+<text x="1660" y="1244" class="note">Koridor tengah 0,90 m menghubungkan kamar dan ruang servis.</text>
+<text x="1660" y="1276" class="note">Acuan awal tinggi dinding 2,80 m; pintu 0,90 × 2,10 m.</text>
+<text x="1200" y="1340" class="small">Ruang tamu di depan • dapur kiri dan kamar mandi kanan di tengah • dua kamar di belakang.</text>
+<text x="1200" y="1370" class="small">Denah ini merupakan acuan visual untuk pemodelan game, bukan gambar kerja konstruksi.</text>
+</svg>

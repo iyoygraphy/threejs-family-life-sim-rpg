@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF5E6" />
+      <stop offset="100%" stop-color="#FDE2C8" />
+    </linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E76F51" />
+      <stop offset="100%" stop-color="#C85338" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <circle cx="406" cy="112" r="46" fill="#FFD166" />
+  <ellipse cx="256" cy="402" rx="196" ry="52" fill="#8AC926" opacity="0.88" />
+  <path d="M116 248 L256 124 L396 248 Z" fill="url(#roof)" stroke="#8B3A26" stroke-width="10" stroke-linejoin="round" />
+  <rect x="148" y="244" width="216" height="148" rx="16" fill="#FCECD8" stroke="#D9B99B" stroke-width="8" />
+  <rect x="220" y="294" width="72" height="98" rx="10" fill="#7EA8A1" stroke="#5A817A" stroke-width="6" />
+  <circle cx="246" cy="346" r="5" fill="#FFF3D6" />
+  <circle cx="266" cy="346" r="5" fill="#FFF3D6" />
+  <rect x="168" y="280" width="38" height="44" rx="6" fill="#BCE3E8" stroke="#5A817A" stroke-width="5" />
+  <rect x="306" y="280" width="38" height="44" rx="6" fill="#BCE3E8" stroke="#5A817A" stroke-width="5" />
+  <path d="M256 218 C242 198 214 206 214 226 C214 244 256 270 256 270 C256 270 298 244 298 226 C298 206 270 198 256 218 Z" fill="#F2849E" />
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "Rumah Aizah",
+  "description": "Prototipe game RPG 3D simulasi kehidupan keluarga offline untuk Aizah dengan rumah 6x10m, halaman taman bermain, rutinitas keluarga, dua kucing, waktu dan cuaca.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
