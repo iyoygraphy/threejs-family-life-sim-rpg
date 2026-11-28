@@ -1,0 +1,16 @@
+{
+  "appId": "com.keluarga.rumahaizah",
+  "appName": "Rumah Aizah",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false,
+    "backgroundColor": "#231915"
+  },
+  "server": {
+    "androidScheme": "https",
+    "cleartext": false
+  }
+}

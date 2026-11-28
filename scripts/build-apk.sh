@@ -25,7 +25,7 @@ npm run build
 
 echo "==> [2/5] Memastikan Capacitor Android tersedia..."
 if [ ! -d "node_modules/@capacitor/android" ] || [ ! -d "node_modules/@capacitor/cli" ]; then
-  npm install --no-save @capacitor/core@7 @capacitor/android@7 @capacitor/cli@7
+  npm install --no-save --legacy-peer-deps @capacitor/core@7 @capacitor/android@7 @capacitor/cli@7
 fi
 
 echo "==> [3/5] Membuat / menyinkronkan proyek Android Capacitor..."
