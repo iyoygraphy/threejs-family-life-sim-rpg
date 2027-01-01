@@ -1,6 +1,13 @@
 # Rumah Aizah — Prototipe Game RPG 3D Simulasi Kehidupan Keluarga
 
-Prototipe game RPG 3D offline bergaya simulasi kehidupan keluarga dalam orientasi **landscape** yang dirancang khusus untuk **Aizah Nadziratul Azmi**.
+[![Android APK Build](https://github.com/iyoygraphy/threejs-family-life-sim-rpg/actions/workflows/build-android-apk.yml/badge.svg)](https://github.com/iyoygraphy/threejs-family-life-sim-rpg/actions/workflows/build-android-apk.yml)
+[![Three.js](https://img.shields.io/badge/Three.js-WebGL2-000000?style=flat-square&logo=threedotjs&logoColor=white)](https://threejs.org)
+[![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5+-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![Capacitor](https://img.shields.io/badge/Android-Capacitor_APK-119EFF?style=flat-square&logo=capacitor&logoColor=white)](https://capacitorjs.com)
+[![PWA](https://img.shields.io/badge/PWA-Offline_Ready-5A0FC8?style=flat-square&logo=pwa&logoColor=white)](https://web.dev/progressive-web-apps/)
+
+Prototipe game RPG 3D offline bergaya simulasi kehidupan keluarga dalam orientasi **landscape** yang dirancang khusus untuk **Aizah**.
 
 ---
 
@@ -53,7 +60,7 @@ npx tsx --test src/game/simulation.test.ts  # Jalankan unit test logika game
 - **Gerak Tubuh & Langkah Halus**: Pathfinding A* dengan *string-pulling* (jalur mulus tanpa zig-zag), interpolasi sudut terpendek (`dampAngle`), serta animasi sendi multi-segmen (pinggul, bahu, siku, lutut, napas, langkah kaki teratur, gerakan menyuap makanan, dan gaya lari 4 kaki + ekor bergelombang untuk kucing).
 - **Meja Makan Keluarga di Ruang Tamu Sambil Menonton TV**: Area makan bersama di ruang tamu dilengkapi meja rendah, hidangan keluarga, bantal duduk, dan interaksi **Makan Bersama Sambil Nonton TV** yang mengajak Ayah dan Ibu ikut duduk makan bersama Aizah.
 - **Suara Natural Bahasa Indonesia & Cache Offline**: Dialog Aizah, Ibu, dan Ayah menggunakan sintesis suara natural Bahasa Indonesia (`gemini-3.8-flash-tts` via `/api/tts` dengan profil suara anak perempuan 4 thn, ibu hangat 28 thn, dan ayah ramah 30 thn) yang otomatis disimpan di `IndexedDB` agar tetap dapat diputar offline, ditambah fallback `speechSynthesis` natural serta suara meong & dengkuran kucing multi-forman Web Audio.
-- **Rumah 6 m × 10 m, Halaman Depan v2, Kontrol Sentuh Landscape & Rutinitas Keluarga**: Proporsi rumah tepat 6:10, taman bermain + mobil polisi & ambulans, kontrol tap-to-move + kamera 360° kanan tanpa analog stick, siklus waktu/cuaca, jadwal Ayah/Ibu/kucing, ajakan Ibu, serta personalisasi `"Game ini dibuat khusus untuk Aizah Nadziratul Azmi"`.
+- **Rumah 6 m × 10 m, Halaman Depan v2, Kontrol Sentuh Landscape & Rutinitas Keluarga**: Proporsi rumah tepat 6:10, taman bermain + mobil polisi & ambulans, kontrol tap-to-move + kamera 360° kanan tanpa analog stick, siklus waktu/cuaca, jadwal Ayah/Ibu/kucing, ajakan Ibu, serta personalisasi `"Game ini dibuat khusus untuk Aizah"`.
 
 ---
 
